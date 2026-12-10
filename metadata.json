@@ -1,0 +1,6 @@
+{
+  "name": "DreamBridge R1×800",
+  "description": "Progetto interattivo e generatore di configurazioni per accoppiare un TV Box Android R1 e un Dreambox DM800 HD in un moderno media center.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
